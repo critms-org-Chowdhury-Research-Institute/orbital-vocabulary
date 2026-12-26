@@ -1,0 +1,95 @@
+[
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Chowdhury",
+      "given_name": "Saraf Mohaimen"
+    },
+    "affiliations": [
+      {
+        "name": "Chowdhury Research Institute for Theoretical Materials Science (CRITMS)"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Hossain",
+      "given_name": "Arif"
+    },
+    "affiliations": [
+      {
+        "name": "Chowdhury Research Institute for Theoretical Materials Science (CRITMS)"
+      },
+      {
+        "name": "Nuclear Power Plant Company Bangladesh Limited (NPCBL)"
+      },
+      {
+        "name": "National Research Nuclear University MEPhI"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Kamal",
+      "given_name": "Md. Shah"
+    },
+    "affiliations": [
+      {
+        "name": "Chowdhury Research Institute for Theoretical Materials Science (CRITMS)"
+      },
+      {
+        "name": "University of Dhaka"
+      },
+      {
+        "name": "Bangladesh Telecommunication Regulatory Commission (BTRC)"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Akther",
+      "given_name": "Salena"
+    },
+    "affiliations": [
+      {
+        "name": "Chowdhury Research Institute for Theoretical Materials Science (CRITMS)"
+      },
+      {
+        "name": "Port City International University"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Sharmin",
+      "given_name": "Fahmida"
+    },
+    "affiliations": [
+      {
+        "name": "Chowdhury Research Institute for Theoretical Materials Science (CRITMS)"
+      },
+      {
+        "name": "Islamic University of Technology (IUT)"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Hafez",
+      "given_name": "Md. Golam"
+    },
+    "affiliations": [
+      {
+        "name": "Chowdhury Research Institute for Theoretical Materials Science (CRITMS)"
+      },
+      {
+        "name": "Chittagong University of Engineering and Technology"
+      }
+    ]
+  }
+]
