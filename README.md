@@ -77,4 +77,4 @@ MIT, see `LICENSE`.
 
 ## Citation
 
-If you use this code, please cite the article above and the archived release of this repository (Zenodo, doi:[CODE DOI]).
+If you use this code, please cite the article above and the archived release of this repository (Zenodo, doi:[10.5281/zenodo.25654806](https://doi.org/10.5281/zenodo.25654806)).
